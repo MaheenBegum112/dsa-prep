@@ -2,7 +2,7 @@ class Solution {
     public int[] productExceptSelf(int[] nums) {
         int n=nums.length;
         int[] prefix=new int[n];
-        int[] suffix=new int[n];
+        
         int [] result=new int[n];
         //prefix product except that particular elemnt
         int product=1;
@@ -10,7 +10,7 @@ class Solution {
             result[i]=product;
             product*=nums[i];
         }
-        //suffix product except that particlauar elemnt
+        
          product=1;
         for(int i=n-1;i>=0;i--){
             result[i]*=product;
