@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/MaheenBegum112/dsa-prep/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/MaheenBegum112/dsa-prep/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/MaheenBegum112/dsa-prep/tree/master/0349-intersection-of-two-arrays) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/MaheenBegum112/dsa-prep/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Two Pointers
 |  |
 | ------- |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/MaheenBegum112/dsa-prep/tree/master/0238-product-of-array-except-self) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/MaheenBegum112/dsa-prep/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Math
 |  |
 | ------- |
@@ -61,4 +63,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/MaheenBegum112/dsa-prep/tree/master/0014-longest-common-prefix) |
+## Sliding Window
+|  |
+| ------- |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/MaheenBegum112/dsa-prep/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 <!---LeetCode Topics End-->
