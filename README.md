@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/MaheenBegum112/dsa-prep/tree/master/0013-roman-to-integer) |
 | [0041-first-missing-positive](https://github.com/MaheenBegum112/dsa-prep/tree/master/0041-first-missing-positive) |
 | [0349-intersection-of-two-arrays](https://github.com/MaheenBegum112/dsa-prep/tree/master/0349-intersection-of-two-arrays) |
+| [0383-ransom-note](https://github.com/MaheenBegum112/dsa-prep/tree/master/0383-ransom-note) |
 ## Binary Search
 |  |
 | ------- |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/MaheenBegum112/dsa-prep/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/MaheenBegum112/dsa-prep/tree/master/0014-longest-common-prefix) |
+| [0383-ransom-note](https://github.com/MaheenBegum112/dsa-prep/tree/master/0383-ransom-note) |
 ## Trie
 |  |
 | ------- |
@@ -67,4 +69,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/MaheenBegum112/dsa-prep/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+## Counting
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/MaheenBegum112/dsa-prep/tree/master/0383-ransom-note) |
 <!---LeetCode Topics End-->
