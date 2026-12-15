@@ -1,26 +1,30 @@
-import java.util.HashSet;
-
 class Solution {
     public int lengthOfLongestSubstring(String s) {
 
+        int[] last = new int[256];
+
+        for (int i = 0; i < 256; i++) {
+            last[i] = -1;
+        }
+
+        int l = 0;
+        int r = 0;
         int maxlen = 0;
 
-        for (int i = 0; i < s.length(); i++) {
+        while (r < s.length()) {
 
-            HashSet<Character> set = new HashSet<>(256);
-            int len = 0;
+            char ch = s.charAt(r);
 
-            for (int j = i; j < s.length(); j++) {
-
-                if (set.contains(s.charAt(j))) {
-                    break;
-                }
-
-                set.add(s.charAt(j));
-
-                len = j - i + 1;
-                maxlen = Math.max(len, maxlen);
+            if (last[ch] >= l) {
+                l = last[ch] + 1;
             }
+
+            int len = r - l + 1;
+            maxlen = Math.max(len, maxlen);
+
+            last[ch] = r;
+
+            r++;
         }
 
         return maxlen;
