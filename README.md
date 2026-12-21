@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/MaheenBegum112/dsa-prep/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/MaheenBegum112/dsa-prep/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/MaheenBegum112/dsa-prep/tree/master/0349-intersection-of-two-arrays) |
+| [0643-maximum-average-subarray-i](https://github.com/MaheenBegum112/dsa-prep/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/MaheenBegum112/dsa-prep/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/MaheenBegum112/dsa-prep/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/MaheenBegum112/dsa-prep/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/MaheenBegum112/dsa-prep/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/MaheenBegum112/dsa-prep/tree/master/0424-longest-repeating-character-replacement) |
+| [0643-maximum-average-subarray-i](https://github.com/MaheenBegum112/dsa-prep/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/MaheenBegum112/dsa-prep/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/MaheenBegum112/dsa-prep/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/MaheenBegum112/dsa-prep/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
