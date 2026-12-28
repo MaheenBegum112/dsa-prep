@@ -1,7 +1,7 @@
 class Solution {
     public int mySqrt(int x) {
 
-        int i = 1;
+        int i = 0;
 
         while ((long)i * i <= x) {
             if ((long)i * i == x) {
