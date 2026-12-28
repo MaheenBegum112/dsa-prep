@@ -1,21 +1,15 @@
 class Solution {
     public int mySqrt(int x) {
 
-        if (x == 0 || x == 1) {
-            return x;
-        }
+        int i = 1;
 
-        for (int i = 1; i <= x ; i++) {
-
-            if ( (long)i * i == x) {
+        while ((long)i * i <= x) {
+            if ((long)i * i == x) {
                 return i;
             }
-
-            if ((long) i * i > x) {
-                return i - 1;
-            }
+            i++;
         }
 
-        return 0;
+        return i - 1;
     }
 }
