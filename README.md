@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/MaheenBegum112/dsa-prep/tree/master/0013-roman-to-integer) |
+| [0412-fizz-buzz](https://github.com/MaheenBegum112/dsa-prep/tree/master/0412-fizz-buzz) |
 ## String
 |  |
 | ------- |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/MaheenBegum112/dsa-prep/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/MaheenBegum112/dsa-prep/tree/master/0076-minimum-window-substring) |
 | [0383-ransom-note](https://github.com/MaheenBegum112/dsa-prep/tree/master/0383-ransom-note) |
+| [0412-fizz-buzz](https://github.com/MaheenBegum112/dsa-prep/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/MaheenBegum112/dsa-prep/tree/master/0424-longest-repeating-character-replacement) |
 ## Trie
 |  |
@@ -95,4 +97,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/MaheenBegum112/dsa-prep/tree/master/0383-ransom-note) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/MaheenBegum112/dsa-prep/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
