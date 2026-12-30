@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/MaheenBegum112/dsa-prep/tree/master/0383-ransom-note) |
 | [0424-longest-repeating-character-replacement](https://github.com/MaheenBegum112/dsa-prep/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/MaheenBegum112/dsa-prep/tree/master/0904-fruit-into-baskets) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/MaheenBegum112/dsa-prep/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Binary Search
 |  |
 | ------- |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/MaheenBegum112/dsa-prep/tree/master/0383-ransom-note) |
 | [0412-fizz-buzz](https://github.com/MaheenBegum112/dsa-prep/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/MaheenBegum112/dsa-prep/tree/master/0424-longest-repeating-character-replacement) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/MaheenBegum112/dsa-prep/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Trie
 |  |
 | ------- |
@@ -95,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/MaheenBegum112/dsa-prep/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/MaheenBegum112/dsa-prep/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/MaheenBegum112/dsa-prep/tree/master/1004-max-consecutive-ones-iii) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/MaheenBegum112/dsa-prep/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/MaheenBegum112/dsa-prep/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Counting
 |  |
